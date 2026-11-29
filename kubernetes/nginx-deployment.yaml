@@ -4,7 +4,7 @@ metadata:
   name: nginx
   namespace: travelduty
 spec:
-  replicas: 3
+  replicas: 2
   selector:
     matchLabels:
       app: nginx
@@ -17,8 +17,8 @@ spec:
       - name: nginx
         image: travelduty/nginx:2.6.2
         ports:
-        - containerPort: 5119
+        - containerPort: 6081
         resources:
           requests:
-            memory: "128Mi"
-            cpu: "100m"
+            memory: "64Mi"
+            cpu: "500m"
