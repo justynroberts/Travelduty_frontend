@@ -4,7 +4,7 @@ metadata:
   name: auth-service
   namespace: travelduty
 spec:
-  replicas: 3
+  replicas: 1
   selector:
     matchLabels:
       app: auth-service
@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: auth-service
-        image: travelduty/auth-service:1.8.4
+        image: travelduty/auth-service:1.0.9
         ports:
-        - containerPort: 8731
+        - containerPort: 6001
         resources:
           requests:
             memory: "128Mi"
-            cpu: "100m"
+            cpu: "250m"
