@@ -1,11 +1,11 @@
 name: Barcelona
 country: Spain
-rating: 3.9/5
+rating: 4.8/5
 price_range: $$
-best_season: Winter
-flights_per_week: 35
-avg_stay_days: 4
+best_season: Spring
+flights_per_week: 9
+avg_stay_days: 12
 accommodations:
-  hotels: 44
-  hostels: 25
-  resorts: 5
+  hotels: 17
+  hostels: 16
+  resorts: 15
