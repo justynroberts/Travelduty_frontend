@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: postgres
-        image: travelduty/postgres:2.9.7
+        image: travelduty/postgres:4.0.3
         ports:
-        - containerPort: 7754
+        - containerPort: 6207
         resources:
           requests:
-            memory: "128Mi"
-            cpu: "500m"
+            memory: "256Mi"
+            cpu: "100m"
