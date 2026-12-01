@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: travelduty/nginx:2.1.2
+        image: travelduty/nginx:4.1.8
         ports:
-        - containerPort: 8343
+        - containerPort: 7293
         resources:
           requests:
             memory: "256Mi"
