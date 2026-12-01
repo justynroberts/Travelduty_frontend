@@ -1,11 +1,11 @@
 name: Dubai
 country: UAE
-rating: 4.8/5
-price_range: $$
-best_season: Spring
+rating: 3.7/5
+price_range: $$$$
+best_season: Winter
 flights_per_week: 35
-avg_stay_days: 3
+avg_stay_days: 7
 accommodations:
-  hotels: 28
-  hostels: 9
-  resorts: 8
+  hotels: 25
+  hostels: 17
+  resorts: 10
