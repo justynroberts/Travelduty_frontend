@@ -4,7 +4,7 @@ metadata:
   name: booking-service
   namespace: travelduty
 spec:
-  replicas: 2
+  replicas: 4
   selector:
     matchLabels:
       app: booking-service
@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: booking-service
-        image: travelduty/booking-service:1.0.7
+        image: travelduty/booking-service:5.5.6
         ports:
-        - containerPort: 3184
+        - containerPort: 6838
         resources:
           requests:
             memory: "128Mi"
