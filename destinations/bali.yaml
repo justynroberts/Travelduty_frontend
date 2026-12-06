@@ -1,11 +1,11 @@
 name: Bali
 country: Indonesia
-rating: 3.3/5
-price_range: $$$$
-best_season: Spring
-flights_per_week: 31
-avg_stay_days: 11
+rating: 3.5/5
+price_range: $$
+best_season: Winter
+flights_per_week: 40
+avg_stay_days: 13
 accommodations:
-  hotels: 25
-  hostels: 24
+  hotels: 26
+  hostels: 9
   resorts: 9
