@@ -1,11 +1,11 @@
 name: Bangkok
 country: Thailand
-rating: 3.3/5
-price_range: $$$
+rating: 4.2/5
+price_range: $$
 best_season: Fall
-flights_per_week: 27
-avg_stay_days: 4
+flights_per_week: 19
+avg_stay_days: 11
 accommodations:
-  hotels: 54
-  hostels: 25
-  resorts: 7
+  hotels: 31
+  hostels: 5
+  resorts: 14
