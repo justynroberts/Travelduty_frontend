@@ -4,7 +4,7 @@ metadata:
   name: redis
   namespace: travelduty
 spec:
-  replicas: 3
+  replicas: 4
   selector:
     matchLabels:
       app: redis
@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: redis
-        image: travelduty/redis:4.7.1
+        image: travelduty/redis:4.9.2
         ports:
-        - containerPort: 7324
+        - containerPort: 6647
         resources:
           requests:
             memory: "256Mi"
