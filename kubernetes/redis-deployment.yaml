@@ -17,8 +17,8 @@ spec:
       - name: redis
         image: travelduty/redis:1.1.1
         ports:
-        - containerPort: 8215
+        - containerPort: 3178
         resources:
           requests:
             memory: "256Mi"
-            cpu: "250m"
+            cpu: "500m"
