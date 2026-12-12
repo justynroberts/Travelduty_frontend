@@ -1,11 +1,11 @@
 name: Singapore
 country: Singapore
-rating: 4.8/5
+rating: 3.8/5
 price_range: $$$$
-best_season: Winter
-flights_per_week: 38
-avg_stay_days: 7
+best_season: Spring
+flights_per_week: 17
+avg_stay_days: 6
 accommodations:
   hotels: 40
   hostels: 16
-  resorts: 19
+  resorts: 20
