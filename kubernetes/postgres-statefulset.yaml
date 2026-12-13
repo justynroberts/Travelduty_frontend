@@ -4,7 +4,7 @@ metadata:
   name: postgres
   namespace: travelduty
 spec:
-  replicas: 3
+  replicas: 5
   selector:
     matchLabels:
       app: postgres
@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: postgres
-        image: travelduty/postgres:3.6.2
+        image: travelduty/postgres:3.2.7
         ports:
-        - containerPort: 4592
+        - containerPort: 6945
         resources:
           requests:
             memory: "256Mi"
