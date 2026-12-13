@@ -4,7 +4,7 @@ metadata:
   name: scheduler
   namespace: travelduty
 spec:
-  replicas: 4
+  replicas: 1
   selector:
     matchLabels:
       app: scheduler
@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: scheduler
-        image: travelduty/scheduler:4.8.5
+        image: travelduty/scheduler:5.6.4
         ports:
-        - containerPort: 3304
+        - containerPort: 7653
         resources:
           requests:
             memory: "64Mi"
