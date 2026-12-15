@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: travelduty/frontend:5.0.6
+        image: travelduty/frontend:4.3.9
         ports:
-        - containerPort: 5231
+        - containerPort: 4725
         resources:
           requests:
-            memory: "128Mi"
+            memory: "256Mi"
             cpu: "250m"
