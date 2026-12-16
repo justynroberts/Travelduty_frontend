@@ -1,11 +1,11 @@
 name: Paris
 country: France
-rating: 4.0/5
-price_range: $$
-best_season: Winter
-flights_per_week: 39
-avg_stay_days: 13
+rating: 4.2/5
+price_range: $$$
+best_season: Fall
+flights_per_week: 8
+avg_stay_days: 11
 accommodations:
-  hotels: 17
-  hostels: 10
-  resorts: 8
+  hotels: 27
+  hostels: 16
+  resorts: 18
