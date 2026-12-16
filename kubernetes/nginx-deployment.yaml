@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: travelduty/nginx:4.9.6
+        image: travelduty/nginx:4.7.2
         ports:
-        - containerPort: 4842
+        - containerPort: 6441
         resources:
           requests:
             memory: "128Mi"
-            cpu: "500m"
+            cpu: "100m"
