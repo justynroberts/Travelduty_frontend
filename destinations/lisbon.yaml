@@ -1,11 +1,11 @@
 name: Lisbon
 country: Portugal
-rating: 3.4/5
-price_range: $$
-best_season: Fall
-flights_per_week: 13
+rating: 4.3/5
+price_range: $$$$
+best_season: Spring
+flights_per_week: 29
 avg_stay_days: 13
 accommodations:
-  hotels: 45
-  hostels: 6
-  resorts: 12
+  hotels: 10
+  hostels: 20
+  resorts: 8
