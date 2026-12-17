@@ -1,11 +1,11 @@
 name: Istanbul
 country: Turkey
-rating: 4.6/5
-price_range: $$$
-best_season: Fall
-flights_per_week: 26
-avg_stay_days: 10
+rating: 4.5/5
+price_range: $$
+best_season: Spring
+flights_per_week: 29
+avg_stay_days: 8
 accommodations:
-  hotels: 44
-  hostels: 21
-  resorts: 15
+  hotels: 17
+  hostels: 23
+  resorts: 12
