@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: redis
-        image: travelduty/redis:2.7.9
+        image: travelduty/redis:2.8.6
         ports:
-        - containerPort: 8616
+        - containerPort: 8197
         resources:
           requests:
             memory: "128Mi"
