@@ -1,11 +1,11 @@
 name: Amsterdam
 country: Netherlands
-rating: 4.3/5
-price_range: $$
-best_season: Fall
-flights_per_week: 13
-avg_stay_days: 14
+rating: 4.6/5
+price_range: $
+best_season: Winter
+flights_per_week: 6
+avg_stay_days: 12
 accommodations:
-  hotels: 22
-  hostels: 15
-  resorts: 16
+  hotels: 35
+  hostels: 14
+  resorts: 12
