@@ -1,11 +1,11 @@
 name: New York
 country: USA
-rating: 4.6/5
-price_range: $$
+rating: 3.9/5
+price_range: $$$$
 best_season: Fall
-flights_per_week: 12
-avg_stay_days: 14
+flights_per_week: 9
+avg_stay_days: 5
 accommodations:
-  hotels: 38
-  hostels: 16
-  resorts: 20
+  hotels: 27
+  hostels: 12
+  resorts: 16
