@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: booking-service
-        image: travelduty/booking-service:1.4.7
+        image: travelduty/booking-service:1.7.8
         ports:
-        - containerPort: 8180
+        - containerPort: 6900
         resources:
           requests:
-            memory: "256Mi"
+            memory: "128Mi"
             cpu: "250m"
