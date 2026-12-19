@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: auth-service
-        image: travelduty/auth-service:5.8.2
+        image: travelduty/auth-service:4.7.2
         ports:
-        - containerPort: 3034
+        - containerPort: 6847
         resources:
           requests:
-            memory: "64Mi"
-            cpu: "100m"
+            memory: "256Mi"
+            cpu: "250m"
