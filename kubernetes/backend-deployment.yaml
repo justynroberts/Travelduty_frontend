@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: backend
-        image: travelduty/backend:2.0.2
+        image: travelduty/backend:5.7.0
         ports:
-        - containerPort: 8558
+        - containerPort: 5432
         resources:
           requests:
             memory: "64Mi"
-            cpu: "250m"
+            cpu: "100m"
