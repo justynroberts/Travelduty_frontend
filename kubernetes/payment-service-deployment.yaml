@@ -4,7 +4,7 @@ metadata:
   name: payment-service
   namespace: travelduty
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: payment-service
@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: payment-service
-        image: travelduty/payment-service:1.0.4
+        image: travelduty/payment-service:3.8.6
         ports:
-        - containerPort: 4474
+        - containerPort: 7776
         resources:
           requests:
             memory: "128Mi"
-            cpu: "250m"
+            cpu: "500m"
