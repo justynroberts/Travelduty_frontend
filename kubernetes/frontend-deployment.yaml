@@ -4,7 +4,7 @@ metadata:
   name: frontend
   namespace: travelduty
 spec:
-  replicas: 3
+  replicas: 4
   selector:
     matchLabels:
       app: frontend
@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: travelduty/frontend:5.9.3
+        image: travelduty/frontend:2.7.5
         ports:
-        - containerPort: 7643
+        - containerPort: 5561
         resources:
           requests:
             memory: "128Mi"
-            cpu: "250m"
+            cpu: "500m"
