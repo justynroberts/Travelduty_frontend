@@ -1,11 +1,11 @@
 name: Rome
 country: Italy
-rating: 3.4/5
+rating: 3.8/5
 price_range: $$$
 best_season: Summer
-flights_per_week: 33
-avg_stay_days: 5
+flights_per_week: 16
+avg_stay_days: 7
 accommodations:
-  hotels: 34
-  hostels: 25
-  resorts: 19
+  hotels: 25
+  hostels: 23
+  resorts: 7
