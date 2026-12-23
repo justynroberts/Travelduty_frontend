@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: postgres
-        image: travelduty/postgres:4.1.0
+        image: travelduty/postgres:1.2.8
         ports:
-        - containerPort: 8223
+        - containerPort: 3684
         resources:
           requests:
             memory: "128Mi"
