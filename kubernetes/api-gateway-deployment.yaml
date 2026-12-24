@@ -4,7 +4,7 @@ metadata:
   name: api-gateway
   namespace: travelduty
 spec:
-  replicas: 4
+  replicas: 1
   selector:
     matchLabels:
       app: api-gateway
@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: api-gateway
-        image: travelduty/api-gateway:5.4.0
+        image: travelduty/api-gateway:3.4.3
         ports:
-        - containerPort: 4802
+        - containerPort: 6104
         resources:
           requests:
             memory: "256Mi"
-            cpu: "500m"
+            cpu: "100m"
