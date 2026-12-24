@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: redis
-        image: travelduty/redis:2.2.4
+        image: travelduty/redis:4.9.8
         ports:
-        - containerPort: 4867
+        - containerPort: 7578
         resources:
           requests:
-            memory: "256Mi"
-            cpu: "250m"
+            memory: "128Mi"
+            cpu: "100m"
