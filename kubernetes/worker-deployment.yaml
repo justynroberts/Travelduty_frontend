@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: worker
-        image: travelduty/worker:5.1.5
+        image: travelduty/worker:4.6.5
         ports:
-        - containerPort: 8525
+        - containerPort: 7795
         resources:
           requests:
-            memory: "64Mi"
-            cpu: "250m"
+            memory: "256Mi"
+            cpu: "100m"
