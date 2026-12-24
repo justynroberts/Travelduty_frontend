@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: backend
-        image: travelduty/backend:3.8.3
+        image: travelduty/backend:3.3.4
         ports:
-        - containerPort: 4348
+        - containerPort: 4002
         resources:
           requests:
             memory: "128Mi"
