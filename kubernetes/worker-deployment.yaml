@@ -4,7 +4,7 @@ metadata:
   name: worker
   namespace: travelduty
 spec:
-  replicas: 4
+  replicas: 5
   selector:
     matchLabels:
       app: worker
@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: worker
-        image: travelduty/worker:4.6.5
+        image: travelduty/worker:2.8.4
         ports:
-        - containerPort: 7795
+        - containerPort: 3400
         resources:
           requests:
             memory: "256Mi"
-            cpu: "100m"
+            cpu: "250m"
