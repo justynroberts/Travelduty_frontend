@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: payment-service
-        image: travelduty/payment-service:5.4.4
+        image: travelduty/payment-service:5.7.9
         ports:
-        - containerPort: 8295
+        - containerPort: 3957
         resources:
           requests:
-            memory: "64Mi"
+            memory: "128Mi"
             cpu: "100m"
