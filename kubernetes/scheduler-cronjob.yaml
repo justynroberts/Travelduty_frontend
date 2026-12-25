@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: scheduler
-        image: travelduty/scheduler:4.3.0
+        image: travelduty/scheduler:1.6.2
         ports:
-        - containerPort: 3916
+        - containerPort: 6600
         resources:
           requests:
             memory: "64Mi"
-            cpu: "250m"
+            cpu: "500m"
