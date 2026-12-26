@@ -4,7 +4,7 @@ metadata:
   name: backend
   namespace: travelduty
 spec:
-  replicas: 3
+  replicas: 4
   selector:
     matchLabels:
       app: backend
@@ -15,9 +15,9 @@ spec:
     spec:
       containers:
       - name: backend
-        image: travelduty/backend:4.6.1
+        image: travelduty/backend:3.2.8
         ports:
-        - containerPort: 3144
+        - containerPort: 8458
         resources:
           requests:
             memory: "64Mi"
