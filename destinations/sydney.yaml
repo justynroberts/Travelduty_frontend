@@ -1,11 +1,11 @@
 name: Sydney
 country: Australia
-rating: 3.6/5
-price_range: $$$
+rating: 4.2/5
+price_range: $
 best_season: Spring
 flights_per_week: 28
-avg_stay_days: 9
+avg_stay_days: 5
 accommodations:
-  hotels: 59
-  hostels: 19
-  resorts: 5
+  hotels: 18
+  hostels: 17
+  resorts: 3
