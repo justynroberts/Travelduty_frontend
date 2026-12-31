@@ -1,11 +1,11 @@
 name: Miami
 country: USA
-rating: 4.0/5
-price_range: $$$$
-best_season: Spring
-flights_per_week: 5
+rating: 4.7/5
+price_range: $$$
+best_season: Winter
+flights_per_week: 28
 avg_stay_days: 6
 accommodations:
-  hotels: 19
-  hostels: 18
-  resorts: 3
+  hotels: 23
+  hostels: 16
+  resorts: 4
