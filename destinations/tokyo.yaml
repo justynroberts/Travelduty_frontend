@@ -1,11 +1,11 @@
 name: Tokyo
 country: Japan
-rating: 3.2/5
+rating: 4.6/5
 price_range: $$$
 best_season: Winter
-flights_per_week: 14
-avg_stay_days: 4
+flights_per_week: 16
+avg_stay_days: 8
 accommodations:
-  hotels: 35
+  hotels: 52
   hostels: 17
-  resorts: 10
+  resorts: 12
