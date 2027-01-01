@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
       - name: api-gateway
-        image: travelduty/api-gateway:1.6.4
+        image: travelduty/api-gateway:4.8.4
         ports:
-        - containerPort: 6454
+        - containerPort: 7334
         resources:
           requests:
             memory: "256Mi"
-            cpu: "500m"
+            cpu: "250m"
