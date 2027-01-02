@@ -1,11 +1,11 @@
 name: London
 country: UK
-rating: 3.8/5
-price_range: $$$
-best_season: Spring
-flights_per_week: 35
-avg_stay_days: 7
+rating: 3.5/5
+price_range: $$
+best_season: Winter
+flights_per_week: 18
+avg_stay_days: 12
 accommodations:
-  hotels: 17
-  hostels: 24
+  hotels: 27
+  hostels: 12
   resorts: 2
